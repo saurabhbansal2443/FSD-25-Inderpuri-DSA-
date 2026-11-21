@@ -13,8 +13,8 @@ public class Power {
         // }
         // System.out.println(res);
 
-        int n = 5;
-        int x = 9;
+        int n = 3;
+        int x = 4;
         int y = 1;
 
         for (int i = 1; i <= x / 2; i++) {
