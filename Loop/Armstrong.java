@@ -4,7 +4,7 @@ public class Armstrong {
     public static void main(String[] args) {
         // Armstrong
 
-        int n = 153;
+        int n = 1634;
 
         int og = n;
 
